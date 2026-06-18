@@ -45,3 +45,22 @@ void ejecutarProceso(MetodoPago pago) {
     print('Operación verificada para tarjeta.');
   }
 }
+### Parámetros en Dart
+​Son los parámetros tradicionales donde el orden en el que se declaran define el orden en el que se deben pasar los argumentos al invocar la función o método.
+​Sintaxis: void configurar(String nombre, int edad) {}
+​Obligatoriedad: Por defecto son obligatorios a menos que se encierren en corchetes [] para hacerlos opcionales.
+
+### ​Parámetros Nombrados
+​Son parámetros que se encierran entre llaves {}. Al invocar la función, se debe especificar explícitamente el nombre del parámetro seguido de dos puntos y su valor. El orden en que se envíen no importa.
+​Sintaxis: void configurar({required String nombre, int? edad}) {}
+​Obligatoriedad: Por defecto son opcionales (deben permitir nulos ? o tener un valor por defecto), a menos que se les anteponga la palabra clave required.
+
+### ​Parámetros Opcionales
+​Dart permite definir parámetros que el usuario puede omitir al invocar la función:
+​Posicionales opcionales: Encerrados en []. Ejemplo: void registrar(String usuario, [String? correo])
+​Nombrados opcionales: Por defecto en {} si no llevan required. Ejemplo: void notificar({String? asunto})
+
+### ​Diferencias y Casos de Uso
+​Posicionales: Ideales cuando la función tiene pocos parámetros (1 o 2) y su significado es obvio por el contexto (ej. calcularArea(double ancho, double alto)).
+
+​Nombrados: Ideales cuando una función tiene 3 o más parámetros, o cuando varios de ellos son opcionales. Aumentan drásticamente la legibilidad del código (ej. CrearUsuario(nombre: 'Juan', rol: 'Admin', activo: true)).
